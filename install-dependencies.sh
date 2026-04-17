@@ -17,6 +17,9 @@ cd ./bitbake-builds/poky-master/build
 ../../../bitbake/bin/bitbake-layers add-layer ../../../meta-openembedded/meta-python
 ../../../bitbake/bin/bitbake-layers add-layer ../../../meta-openembedded/meta-networking
 
+# Enable password-less root login
+../../../bitbake-config-build enable-fragment core/yocto/root-login-with-empty-password
+
 # Accept Synaptics license killswitch
 rm ./conf/local.conf
 echo '\nLICENSE_FLAGS_ACCEPTED = "synaptics-killswitch"' >> ./conf/local.conf
