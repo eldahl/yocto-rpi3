@@ -1,0 +1,6 @@
+bitbake/
+bitbake-builds/
+meta-openembedded/
+meta-raspberrypi/
+
+bitbake-cookerdaemon.log
